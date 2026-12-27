@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Sabine Dinovo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html"><span aria-hidden="true"></span> Sabine Dinovo's Portfolio</a>
+    <nav aria-label="Main">
+      <a href="index.html">About me</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+    </nav>
+  </header>
+  <main class="work">
+    <h1>Projects<em>.</em></h1>
+    <!-- Copy a whole project div to add another project.
+         To use your own photo, put it in images/ and edit the img src and alt. -->
+    <div class="grid">
+      <div class="project">
+        <img src="images/tfdimage.png" alt="Illustration of an interactive web page">
+        <div class="copy">
+          <p class="label">Web development · JavaScript</p>
+          <h2>Tools for Democracy</h2>
+          <p>At the Tufts IDEA Lab, I’m building a web application that helps people get involved in grassroots civic efforts.</p>
+          <p class="details">I prototype the pages and navigation in Figma, then implement the front end in HTML, CSS, and JavaScript. The website can be viewed <a href="https://toolsfordemocracy2.netlify.app/#home">here!</a></p>
+        </div>
+      </div>
+
+      <div class="project">
+        <img src="images/reeliimg.png" alt="Illustration of a fishing line cast from a dock at sunset">
+        <div class="copy">
+          <p class="label">Game development · C# / Unity</p>
+          <h2>Reeli?</h2>
+          <p>My sister and I are making a 2D fishing game with rhythm-based gameplay. She creates the art and animations, and I write the code.</p>
+          <p class="details">I built the scoring, difficulty progression, and inventory systems. I also wrote the code that saves and restores the player’s progress. The prototype can be played <a href="https://dinotwins.itch.io/reeli">here!</a> The password is 'hi'.</p>
+        </div>
+      </div>
+
+      <div class="project">
+        <img src="images/midiimg.webp" alt="Illustration of a MIDI keyboard with four colored lights">
+        <div class="copy">
+          <p class="label">Digital electronics · SystemVerilog</p>
+          <h2>FPGA Bomb Defusal Game</h2>
+          <p>In this five-phase game on an UPduino board, I built a challenge where players enter a four-note sequence on a MIDI keyboard.</p>
+          <p class="details">I designed the interface connecting all five phases to the main controller. My phase generates pseudorandom sequences, checks notes as they’re played, and synthesizes audio.</p>
+        </div>
+      </div>
+
+      <div class="project">
+        <img src="images/autophobiaimg.png" alt="Illustration of light spilling through a doorway in a dark hall">
+        <div class="copy">
+          <p class="label">Team leadership · C# / Unity</p>
+          <h2>Autophobia</h2>
+          <p>I led a team of four programmers through six weeks of development on our final game design project at Tufts.</p>
+          <p class="details">I wrote reusable C# modules, coordinated programming tasks, and helped teammates integrate their work by resolving Git merge conflicts. Our website for the game can be viewed <a href="https://jbeanietemple.github.io/">here</a> and played <a href="https://autophobiagame.itch.io/autophobia-final">here!</a></p>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <strong>Sabine Dinovo</strong>
+    <a href="https://github.com/sdinov01">GitHub ↗</a>
+    <a href="https://linkedin.com/in/sabine-dinovo">LinkedIn ↗</a>
+    <a href="mailto:sabinedinovo@gmail.com">Email ↗</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
